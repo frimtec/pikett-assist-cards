@@ -86,6 +86,52 @@
       "updated": "2026-12-08",
       "path": "cards/global/github/github-status.json",
       "sha256": "1e5d9a375a3d81f4330526fbf4067582f52d3c08b40373589b7093cd325485a8"
+    },
+    {
+      "id": "six-sic-ip-status",
+      "title": "SIX SIC IP status",
+      "description": "Service status of the Swiss instant payments system SIC IP from the public SIX API: clearing state, clearing day, service up or down and general stop.",
+      "country": "CH",
+      "company": "SIX",
+      "category": "Status page",
+      "tags": [
+        "sic",
+        "clearing",
+        "payments",
+        "banking",
+        "instant-payments"
+      ],
+      "language": "en",
+      "author": "frimtec",
+      "requiresAuth": false,
+      "setupNotes": "No changes needed. The public SIX status API needs no credentials.",
+      "documentation": "https://www.six-group.com/en/products-services/banking-services/interbank-clearing/online-services/system-status.html",
+      "updated": "2026-12-08",
+      "path": "cards/ch/six/six-sic-ip-status.json",
+      "sha256": "8d3fb5707c01b52f40af53c8f5fe5783b6c7fdbad2c49d01230a13ff570e0c56"
+    },
+    {
+      "id": "six-sic-rtgs-status",
+      "title": "SIX SIC RTGS status",
+      "description": "Service status of the Swiss interbank clearing system SIC (RTGS) from the public SIX API: clearing state, clearing day, service up or down and general stop.",
+      "country": "CH",
+      "company": "SIX",
+      "category": "Status page",
+      "tags": [
+        "sic",
+        "clearing",
+        "payments",
+        "banking",
+        "rtgs"
+      ],
+      "language": "en",
+      "author": "frimtec",
+      "requiresAuth": false,
+      "setupNotes": "No changes needed. The public SIX status API needs no credentials.",
+      "documentation": "https://www.six-group.com/en/products-services/banking-services/interbank-clearing/online-services/system-status.html",
+      "updated": "2026-12-08",
+      "path": "cards/ch/six/six-sic-rtgs-status.json",
+      "sha256": "125093dbb3df1e26b94a389bd054f4426515f6778c166be86a79890ff6d08681"
     }
   ]
 }

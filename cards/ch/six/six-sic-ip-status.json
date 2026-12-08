@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/template.schema.json",
+  "schemaVersion": 1,
+  "meta": {
+    "id": "six-sic-ip-status",
+    "title": "SIX SIC IP status",
+    "description": "Service status of the Swiss instant payments system SIC IP from the public SIX API: clearing state, clearing day, service up or down and general stop.",
+    "country": "CH",
+    "company": "SIX",
+    "category": "Status page",
+    "tags": ["sic", "clearing", "payments", "banking", "instant-payments"],
+    "language": "en",
+    "author": "frimtec",
+    "requiresAuth": false,
+    "setupNotes": "No changes needed. The public SIX status API needs no credentials.",
+    "documentation": "https://www.six-group.com/en/products-services/banking-services/interbank-clearing/online-services/system-status.html",
+    "updated": "2026-12-08"
+  },
+  "card": {
+    "title": "SIC-IP",
+    "titlePath": "businessVersions[*]",
+    "titleFormat": "IP {value}",
+    "icon": "SERVICE",
+    "onCallOnly": false,
+    "url": "https://api.six-group.com/api/sic/pci_p/status/v2/servicestatus",
+    "timeoutSeconds": 10,
+    "refreshSeconds": 60,
+    "valuePath": "clearingState",
+    "valueFormat": "{value}",
+    "detailPath": "clearingDay",
+    "detailFormat": "{value}",
+    "rules": [
+      { "path": "status", "operator": "EQUALS", "operand": "DOWN", "state": "RED" },
+      { "path": "generalStopStatus", "operator": "NOT_EQUALS", "operand": "INACTIVE", "state": "YELLOW" },
+      { "path": "status", "operator": "EQUALS", "operand": "UP", "state": "GREEN" }
+    ],
+    "defaultState": "OFF",
+    "errorState": "RED",
+    "linkUrl": "https://www.six-group.com/en/products-services/banking-services/interbank-clearing/online-services/system-status.html"
+  }
+}
