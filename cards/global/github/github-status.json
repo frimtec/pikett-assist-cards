@@ -1,0 +1,37 @@
+{
+  "$schema": "../../../schema/template.schema.json",
+  "schemaVersion": 1,
+  "meta": {
+    "id": "github-status",
+    "title": "GitHub status",
+    "description": "Overall status of GitHub from its public status page: operational, minor, major or critical incident.",
+    "country": "global",
+    "company": "GitHub",
+    "category": "Status page",
+    "tags": ["git", "statuspage", "devops"],
+    "language": "en",
+    "author": "frimtec",
+    "requiresAuth": false,
+    "setupNotes": "No changes needed. The public status page needs no credentials.",
+    "documentation": "https://www.githubstatus.com/api",
+    "updated": "2026-12-08"
+  },
+  "card": {
+    "title": "GitHub",
+    "icon": "CLOUD",
+    "onCallOnly": false,
+    "url": "https://www.githubstatus.com/api/v2/status.json",
+    "timeoutSeconds": 10,
+    "refreshSeconds": 300,
+    "valuePath": "status.description",
+    "valueFormat": "{value}",
+    "rules": [
+      { "path": "status.indicator", "operator": "EQUALS", "operand": "none", "state": "GREEN" },
+      { "path": "status.indicator", "operator": "EQUALS", "operand": "minor", "state": "YELLOW" },
+      { "path": "status.indicator", "operator": "MATCHES", "operand": "major|critical", "state": "RED" }
+    ],
+    "defaultState": "YELLOW",
+    "errorState": "RED",
+    "linkUrl": "https://www.githubstatus.com"
+  }
+}

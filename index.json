@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "templates": [
+    {
+      "id": "github-status",
+      "title": "GitHub status",
+      "description": "Overall status of GitHub from its public status page: operational, minor, major or critical incident.",
+      "country": "global",
+      "company": "GitHub",
+      "category": "Status page",
+      "tags": [
+        "git",
+        "statuspage",
+        "devops"
+      ],
+      "language": "en",
+      "author": "frimtec",
+      "requiresAuth": false,
+      "setupNotes": "No changes needed. The public status page needs no credentials.",
+      "documentation": "https://www.githubstatus.com/api",
+      "updated": "2026-12-08",
+      "path": "cards/global/github/github-status.json",
+      "sha256": "1e5d9a375a3d81f4330526fbf4067582f52d3c08b40373589b7093cd325485a8"
+    }
+  ]
+}
