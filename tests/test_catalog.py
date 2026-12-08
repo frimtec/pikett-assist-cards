@@ -96,7 +96,7 @@ class CatalogTest(unittest.TestCase):
     def test_header_value_is_rejected(self):
         self.assert_errors(
             self.variant(lambda t: t["card"].update(headers=[{"name": "Authorization", "value": "Bearer secret"}])),
-            "card/headers/0/value",
+            "card/headers/0/value: header values must be empty",
         )
 
     def test_header_name_without_value_is_valid(self):

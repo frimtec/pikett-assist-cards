@@ -1,0 +1,37 @@
+{
+  "$schema": "../../../schema/template.schema.json",
+  "schemaVersion": 1,
+  "meta": {
+    "id": "cloudflare-status",
+    "title": "Cloudflare status",
+    "description": "Overall status of Cloudflare services such as CDN, DNS and Zero Trust from the public status page: operational, minor, major or critical incident.",
+    "country": "global",
+    "company": "Cloudflare",
+    "category": "Status page",
+    "tags": ["cdn", "dns", "statuspage", "network"],
+    "language": "en",
+    "author": "frimtec",
+    "requiresAuth": false,
+    "setupNotes": "No changes needed. The public status page needs no credentials.",
+    "documentation": "https://www.cloudflarestatus.com/api",
+    "updated": "2026-12-08"
+  },
+  "card": {
+    "title": "Cloudflare",
+    "icon": "CLOUD",
+    "onCallOnly": false,
+    "url": "https://www.cloudflarestatus.com/api/v2/status.json",
+    "timeoutSeconds": 10,
+    "refreshSeconds": 300,
+    "valuePath": "status.description",
+    "valueFormat": "{value}",
+    "rules": [
+      { "path": "status.indicator", "operator": "EQUALS", "operand": "none", "state": "GREEN" },
+      { "path": "status.indicator", "operator": "EQUALS", "operand": "minor", "state": "YELLOW" },
+      { "path": "status.indicator", "operator": "MATCHES", "operand": "major|critical", "state": "RED" }
+    ],
+    "defaultState": "YELLOW",
+    "errorState": "RED",
+    "linkUrl": "https://www.cloudflarestatus.com"
+  }
+}

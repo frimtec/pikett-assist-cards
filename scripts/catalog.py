@@ -124,6 +124,14 @@ def schema_validator(name):
         return validator_class(schema, resolver=resolver)
 
 
+def error_message(error):
+    """Returns the message of a schema error, in plain words where the schema message is misleading."""
+    path = list(error.absolute_path)
+    if error.validator == "maxLength" and path[:2] == ["card", "headers"] and path[-1:] == ["value"]:
+        return "header values must be empty, users enter credentials after the import"
+    return error.message
+
+
 def check_template(path, template_validator):
     """Returns the list of errors of one template file."""
     relative = path.relative_to(ROOT).as_posix()
@@ -132,7 +140,7 @@ def check_template(path, template_validator):
     except (json.JSONDecodeError, UnicodeDecodeError) as e:
         return [f"{relative}: not valid JSON: {e}"]
     errors = [
-        f"{relative}: {'/'.join(map(str, error.absolute_path)) or '(root)'}: {error.message}"
+        f"{relative}: {'/'.join(map(str, error.absolute_path)) or '(root)'}: {error_message(error)}"
         for error in sorted(template_validator.iter_errors(template), key=lambda e: list(map(str, e.absolute_path)))
     ]
     if errors:

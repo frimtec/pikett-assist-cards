@@ -4,7 +4,7 @@ Prepared custom state cards for [PAssist](https://github.com/frimtec/pikett-assi
 
 A custom state card polls a REST resource and shows a value and a traffic light on the PAssist overview, for example the status of a service you are on call for. Setting one up means knowing the URL, the JSON structure of the response, the field paths and the rules. This catalog collects cards that already work, so others can reuse them.
 
-In PAssist, choose **Settings → Custom state cards → Add from catalog**, search or filter by country and category, and open a card. The editor opens with the card filled in. Adapt what the setup notes mention, test it and save it.
+In PAssist, choose **Settings → Custom state cards → From catalog**, search or filter by country and category, and open a card. The editor opens with the card filled in. Adapt what the setup notes mention, test it and save it.
 
 > Support for the catalog in the app is under development.
 
@@ -82,6 +82,16 @@ The easiest way to create a template: set the card up in PAssist, test it, expor
 The maintainer reviews every card before it is merged, because a card decides which server the app contacts.
 
 CI runs the tests of the script and validates all templates on every pull request. After a merge to `main`, it regenerates `index.json` with the metadata, path and SHA-256 hash of every template, and commits it. The app checks the hash when it downloads a template.
+
+## How the app uses the catalog
+
+- The app downloads `index.json` only when the user opens the catalog, and a template only when the user taps it. Nothing is downloaded in the background.
+- The search and the country and category filters work on the metadata in `index.json`. The filter values are taken from the cards in the index, so a new category or country needs no app change.
+- Cards with a `minAppVersion` above the installed app version are not listed.
+- Before the import, the app shows the description, the server the card contacts, the setup notes, whether credentials are needed, the author and the date of the last update.
+- The app checks the SHA-256 hash of the template against `index.json`, accepts only paths below the catalog URL, and treats the template as untrusted: size limit, strict JSON, the limits of a normal card, and all header values removed.
+- The card opens in the editor as a new card. It is saved only when the user saves it, after the same validation as a card entered by hand.
+- An `index.json` `version` or a template `schemaVersion` above the one the app supports makes the app ask for an update. Increase them only for changes that older apps cannot read.
 
 ## Validation
 

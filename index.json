@@ -2,6 +2,71 @@
   "version": 1,
   "templates": [
     {
+      "id": "atlassian-status",
+      "title": "Atlassian status",
+      "description": "Overall status of the Atlassian cloud products such as Jira and Confluence from the public status page: operational, minor, major or critical incident.",
+      "country": "global",
+      "company": "Atlassian",
+      "category": "Status page",
+      "tags": [
+        "jira",
+        "confluence",
+        "statuspage",
+        "ticketing"
+      ],
+      "language": "en",
+      "author": "frimtec",
+      "requiresAuth": false,
+      "setupNotes": "No changes needed. The public status page needs no credentials.",
+      "documentation": "https://status.atlassian.com/api",
+      "updated": "2026-12-08",
+      "path": "cards/global/atlassian/atlassian-status.json",
+      "sha256": "bd4c6e65613eeaa3051b82e29596288743a03c590ef49b74991fc50d59d6a99f"
+    },
+    {
+      "id": "cloudflare-status",
+      "title": "Cloudflare status",
+      "description": "Overall status of Cloudflare services such as CDN, DNS and Zero Trust from the public status page: operational, minor, major or critical incident.",
+      "country": "global",
+      "company": "Cloudflare",
+      "category": "Status page",
+      "tags": [
+        "cdn",
+        "dns",
+        "statuspage",
+        "network"
+      ],
+      "language": "en",
+      "author": "frimtec",
+      "requiresAuth": false,
+      "setupNotes": "No changes needed. The public status page needs no credentials.",
+      "documentation": "https://www.cloudflarestatus.com/api",
+      "updated": "2026-12-08",
+      "path": "cards/global/cloudflare/cloudflare-status.json",
+      "sha256": "c61c4335df39027d1387649f69e90420e358a2a649ae9259aed751a9fe1047f3"
+    },
+    {
+      "id": "discord-status",
+      "title": "Discord status",
+      "description": "Overall status of Discord from its public status page: operational, minor, major or critical incident.",
+      "country": "global",
+      "company": "Discord",
+      "category": "Status page",
+      "tags": [
+        "chat",
+        "messaging",
+        "statuspage"
+      ],
+      "language": "en",
+      "author": "frimtec",
+      "requiresAuth": false,
+      "setupNotes": "No changes needed. The public status page needs no credentials.",
+      "documentation": "https://discordstatus.com/api",
+      "updated": "2026-12-08",
+      "path": "cards/global/discord/discord-status.json",
+      "sha256": "800e9dbf7603bd5f8291ee23b6a237ab63027c13a201d26d2634f0949f149750"
+    },
+    {
       "id": "github-status",
       "title": "GitHub status",
       "description": "Overall status of GitHub from its public status page: operational, minor, major or critical incident.",
