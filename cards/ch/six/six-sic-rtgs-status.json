@@ -14,7 +14,7 @@
     "requiresAuth": false,
     "setupNotes": "No changes needed. The public SIX status API needs no credentials.",
     "documentation": "https://www.six-group.com/en/products-services/banking-services/interbank-clearing/online-services/system-status.html",
-    "updated": "2026-12-08"
+    "updated": "2026-12-09"
   },
   "card": {
     "title": "SIC-RTGS",
