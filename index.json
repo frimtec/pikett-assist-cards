@@ -106,9 +106,9 @@
       "requiresAuth": false,
       "setupNotes": "No changes needed. The public SIX status API needs no credentials.",
       "documentation": "https://www.six-group.com/en/products-services/banking-services/interbank-clearing/online-services/system-status.html",
-      "updated": "2026-12-08",
+      "updated": "2026-12-09",
       "path": "cards/ch/six/six-sic-ip-status.json",
-      "sha256": "f567ab78d9630ac067af54a0e789e1da116a85b6303dcbbc164688441ea9f253"
+      "sha256": "0b163e640003c5e13b5d61616fa1400bda5b67242497b6e3a462839232718690"
     },
     {
       "id": "six-sic-rtgs-status",
@@ -129,9 +129,9 @@
       "requiresAuth": false,
       "setupNotes": "No changes needed. The public SIX status API needs no credentials.",
       "documentation": "https://www.six-group.com/en/products-services/banking-services/interbank-clearing/online-services/system-status.html",
-      "updated": "2026-12-08",
+      "updated": "2026-12-09",
       "path": "cards/ch/six/six-sic-rtgs-status.json",
-      "sha256": "3b8815c859ef4d7893cd6168450a1ca2f55ba672ce4a3c672fddfc8ff7fb4a1d"
+      "sha256": "1d4eb6f92714f23d041cc1f6255ac8edb61f0deead72f579f56892cdbb1f005c"
     }
   ]
 }
