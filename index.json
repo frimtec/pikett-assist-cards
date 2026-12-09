@@ -108,7 +108,7 @@
       "documentation": "https://www.six-group.com/en/products-services/banking-services/interbank-clearing/online-services/system-status.html",
       "updated": "2026-12-08",
       "path": "cards/ch/six/six-sic-ip-status.json",
-      "sha256": "8d3fb5707c01b52f40af53c8f5fe5783b6c7fdbad2c49d01230a13ff570e0c56"
+      "sha256": "f567ab78d9630ac067af54a0e789e1da116a85b6303dcbbc164688441ea9f253"
     },
     {
       "id": "six-sic-rtgs-status",
@@ -131,7 +131,7 @@
       "documentation": "https://www.six-group.com/en/products-services/banking-services/interbank-clearing/online-services/system-status.html",
       "updated": "2026-12-08",
       "path": "cards/ch/six/six-sic-rtgs-status.json",
-      "sha256": "125093dbb3df1e26b94a389bd054f4426515f6778c166be86a79890ff6d08681"
+      "sha256": "3b8815c859ef4d7893cd6168450a1ca2f55ba672ce4a3c672fddfc8ff7fb4a1d"
     }
   ]
 }
