@@ -4,7 +4,7 @@
   "meta": {
     "id": "six-sic-ip-status",
     "title": "SIX SIC IP status",
-    "description": "Service status of the Swiss instant payments system SIC IP from the public SIX API: clearing state, clearing day, service up or down and general stop.",
+    "description": "Service status of the Swiss instant payments system SIC IP from the public SIX API: clearing state, clearing day, service up (green) or down (red) and general stop (yellow).",
     "country": "CH",
     "company": "SIX",
     "category": "Status page",
@@ -14,7 +14,7 @@
     "requiresAuth": false,
     "setupNotes": "No changes needed. The public SIX status API needs no credentials.",
     "documentation": "https://www.six-group.com/en/products-services/banking-services/interbank-clearing/online-services/system-status.html",
-    "updated": "2026-12-09"
+    "updated": "2026-12-12"
   },
   "card": {
     "title": "SIC-IP",
@@ -35,7 +35,7 @@
       { "path": "status", "operator": "EQUALS", "operand": "UP", "state": "GREEN" }
     ],
     "defaultState": "OFF",
-    "errorState": "RED",
+    "errorState": "OFF",
     "linkUrl": "https://www.six-group.com/en/products-services/banking-services/interbank-clearing/online-services/system-status.html"
   }
 }
