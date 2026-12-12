@@ -90,7 +90,7 @@
     {
       "id": "six-sic-ip-status",
       "title": "SIX SIC IP status",
-      "description": "Service status of the Swiss instant payments system SIC IP from the public SIX API: clearing state, clearing day, service up or down and general stop.",
+      "description": "Service status of the Swiss instant payments system SIC IP from the public SIX API: clearing state, clearing day, service up (green) or down (red) and general stop (yellow).",
       "country": "CH",
       "company": "SIX",
       "category": "Status page",
@@ -106,14 +106,14 @@
       "requiresAuth": false,
       "setupNotes": "No changes needed. The public SIX status API needs no credentials.",
       "documentation": "https://www.six-group.com/en/products-services/banking-services/interbank-clearing/online-services/system-status.html",
-      "updated": "2026-12-09",
+      "updated": "2026-12-12",
       "path": "cards/ch/six/six-sic-ip-status.json",
-      "sha256": "0b163e640003c5e13b5d61616fa1400bda5b67242497b6e3a462839232718690"
+      "sha256": "42f5d38bf1a2353c4e86b9932b68f384340650f36d351177bbec8f520d0414b2"
     },
     {
       "id": "six-sic-rtgs-status",
       "title": "SIX SIC RTGS status",
-      "description": "Service status of the Swiss interbank clearing system SIC (RTGS) from the public SIX API: clearing state, clearing day, service up or down and general stop.",
+      "description": "Service status of the Swiss interbank clearing system SIC (RTGS) from the public SIX API: clearing state, clearing day, service up (green) or down (red) and general stop (yellow).",
       "country": "CH",
       "company": "SIX",
       "category": "Status page",
@@ -129,9 +129,9 @@
       "requiresAuth": false,
       "setupNotes": "No changes needed. The public SIX status API needs no credentials.",
       "documentation": "https://www.six-group.com/en/products-services/banking-services/interbank-clearing/online-services/system-status.html",
-      "updated": "2026-12-09",
+      "updated": "2026-12-12",
       "path": "cards/ch/six/six-sic-rtgs-status.json",
-      "sha256": "1d4eb6f92714f23d041cc1f6255ac8edb61f0deead72f579f56892cdbb1f005c"
+      "sha256": "c93c4b83fcb257f7cdb78f84b4bbdd36e92bb5b803ee34034408e82561065b03"
     }
   ]
 }
