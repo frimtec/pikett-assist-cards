@@ -6,8 +6,6 @@ A custom state card polls a REST resource and shows a value and a traffic light 
 
 In PAssist, choose **Settings → Custom state cards → From catalog**, search or filter by country and category, and open a card. The editor opens with the card filled in. Adapt what the setup notes mention, test it and save it.
 
-> Support for the catalog in the app is under development.
-
 ## Repository layout
 
 ```
